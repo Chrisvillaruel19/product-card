@@ -1,0 +1,44 @@
+/* Container for all products */
+.product-card {
+  display: flex;
+  flex-wrap: wrap;          /* wrap to new row if too many */
+  gap: 20px;                /* space between cards */
+  justify-content: center;  /* center them horizontally */
+  margin-top: 50px;
+}
+
+/* Each product card */
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card .image {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}
+
+button {
+  padding: 8px 12px;
+  margin-top: 8px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
